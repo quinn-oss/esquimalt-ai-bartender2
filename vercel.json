@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "functions": {
+    "backend/api/*.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "routes": [
+    {
+      "src": "/chat",
+      "dest": "backend/api/chat.js"
+    }
+  ]
+}
